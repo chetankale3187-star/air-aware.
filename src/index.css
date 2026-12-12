@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #060a08;
+    color: #ecf3ef;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Leaflet dark map container overrides */
+.leaflet-container {
+  background: #070d0a;
+  font-family: var(--font-sans);
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #0b1611 !important;
+  color: #ecf3ef !important;
+  border: 1px solid rgba(52, 211, 153, 0.22);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.65) !important;
+}
+
+.leaflet-popup-close-button {
+  color: #9ab3a6 !important;
+}
+
+.leaflet-control-zoom a {
+  background-color: #0b1611 !important;
+  color: #d1e3d9 !important;
+  border-color: rgba(52, 211, 153, 0.2) !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: #13251c !important;
+  color: #34d399 !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(6, 10, 8, 0.78) !important;
+  color: #7c9689 !important;
+  font-size: 10px !important;
+}
+
+.leaflet-control-attribution a {
+  color: #9ab3a6 !important;
+}

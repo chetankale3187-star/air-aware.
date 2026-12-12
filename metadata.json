@@ -1,0 +1,10 @@
+{
+  "name": "AirAware – Smart Air Pollution Monitoring & Prediction System",
+  "description": "Real-time air quality intelligence, 24-hour machine learning forecasting, regional pollution mapping, security controls, and personalized health guidance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
